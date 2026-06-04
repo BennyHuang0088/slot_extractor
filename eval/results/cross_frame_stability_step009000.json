@@ -1,0 +1,3288 @@
+{
+  "ckpt": "ckpts/slot8_d256/step_009000.pt",
+  "frame_csv": "data/meta/combined_frames.csv",
+  "gap": 30,
+  "episodes_per_domain": 30,
+  "num_pairs": 60,
+  "overall": {
+    "count": 480,
+    "mean": 0.8588234186172485,
+    "std": 0.1550302803516388,
+    "min": 0.2543060779571533,
+    "p05": 0.4859026372432709,
+    "p25": 0.8077552318572998,
+    "p50": 0.9268831014633179,
+    "p75": 0.96285480260849,
+    "p95": 0.9867022633552551,
+    "max": 0.9951298236846924
+  },
+  "by_domain": {
+    "human": {
+      "count": 240,
+      "mean": 0.829041600227356,
+      "std": 0.16174516081809998,
+      "min": 0.272294819355011,
+      "p05": 0.48065248131752014,
+      "p25": 0.7489068508148193,
+      "p50": 0.8862113952636719,
+      "p75": 0.953554630279541,
+      "p95": 0.9835662841796875,
+      "max": 0.9923996925354004
+    },
+    "robot": {
+      "count": 240,
+      "mean": 0.8886051177978516,
+      "std": 0.14189212024211884,
+      "min": 0.2543060779571533,
+      "p05": 0.5291325449943542,
+      "p25": 0.8794422149658203,
+      "p50": 0.9453434944152832,
+      "p75": 0.9691274166107178,
+      "p95": 0.9875901937484741,
+      "max": 0.9951298236846924
+    }
+  },
+  "verdict": "stable",
+  "pairs": [
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "49",
+      "frame_idx_a": 68,
+      "frame_idx_b": 98,
+      "mean_cosine": 0.6486345492303371,
+      "matches": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "cosines": [
+        0.6206176280975342,
+        0.4328633248806,
+        0.687734842300415,
+        0.6778650879859924,
+        0.6595003604888916,
+        0.7352755069732666,
+        0.6445217132568359,
+        0.7306979298591614
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/49/0068.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/49/0098.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "63",
+      "frame_idx_a": 31,
+      "frame_idx_b": 61,
+      "mean_cosine": 0.8215360790491104,
+      "matches": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "cosines": [
+        0.957254946231842,
+        0.860435426235199,
+        0.8386452794075012,
+        0.8270250558853149,
+        0.7566124200820923,
+        0.8408536314964294,
+        0.7574800252914429,
+        0.7339818477630615
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/63/0031.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/63/0061.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "23",
+      "frame_idx_a": 5,
+      "frame_idx_b": 35,
+      "mean_cosine": 0.6700212024152279,
+      "matches": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "cosines": [
+        0.7476074695587158,
+        0.3987819254398346,
+        0.7085843086242676,
+        0.48316770792007446,
+        0.5645185708999634,
+        0.8283472061157227,
+        0.7846243381500244,
+        0.8445380926132202
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/23/0005.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/23/0035.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "50",
+      "frame_idx_a": 29,
+      "frame_idx_b": 59,
+      "mean_cosine": 0.9566376581788063,
+      "matches": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "cosines": [
+        0.9448637962341309,
+        0.9379153251647949,
+        0.9353107213973999,
+        0.9646161794662476,
+        0.9847150444984436,
+        0.9676503539085388,
+        0.9420524835586548,
+        0.97597736120224
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/50/0029.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/50/0059.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "30",
+      "frame_idx_a": 48,
+      "frame_idx_b": 78,
+      "mean_cosine": 0.8682669326663017,
+      "matches": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "cosines": [
+        0.9209520816802979,
+        0.809859573841095,
+        0.8488813042640686,
+        0.8901054859161377,
+        0.9639179110527039,
+        0.7796927094459534,
+        0.8793224096298218,
+        0.8534039855003357
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/30/0048.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/30/0078.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "55",
+      "frame_idx_a": 17,
+      "frame_idx_b": 47,
+      "mean_cosine": 0.9865669012069702,
+      "matches": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "cosines": [
+        0.9822791814804077,
+        0.9776344299316406,
+        0.9907287359237671,
+        0.9923996925354004,
+        0.9835058450698853,
+        0.9869893789291382,
+        0.9898766279220581,
+        0.9891213178634644
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/55/0017.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/55/0047.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "8",
+      "frame_idx_a": 14,
+      "frame_idx_b": 44,
+      "mean_cosine": 0.8235679939389229,
+      "matches": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "cosines": [
+        0.7854772210121155,
+        0.7984236478805542,
+        0.8583848476409912,
+        0.7217600345611572,
+        0.9590091705322266,
+        0.798700213432312,
+        0.8925310373306274,
+        0.7742577791213989
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/8/0014.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/8/0044.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "46",
+      "frame_idx_a": 28,
+      "frame_idx_b": 58,
+      "mean_cosine": 0.9755964875221252,
+      "matches": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "cosines": [
+        0.9815534353256226,
+        0.9803451895713806,
+        0.9833135604858398,
+        0.972991943359375,
+        0.9653548002243042,
+        0.965927243232727,
+        0.9794652462005615,
+        0.9758204817771912
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/46/0028.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/46/0058.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "57",
+      "frame_idx_a": 41,
+      "frame_idx_b": 71,
+      "mean_cosine": 0.6127926148474216,
+      "matches": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "cosines": [
+        0.272294819355011,
+        0.38412120938301086,
+        0.5764855742454529,
+        0.9471774101257324,
+        0.7201632261276245,
+        0.558704137802124,
+        0.6719688177108765,
+        0.771425724029541
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/57/0041.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/57/0071.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "39",
+      "frame_idx_a": 3,
+      "frame_idx_b": 33,
+      "mean_cosine": 0.7223222330212593,
+      "matches": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "cosines": [
+        0.7046096324920654,
+        0.7072435617446899,
+        0.7790073752403259,
+        0.6537127494812012,
+        0.7116998434066772,
+        0.7743237018585205,
+        0.7669963836669922,
+        0.680984616279602
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/39/0003.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/39/0033.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "15",
+      "frame_idx_a": 29,
+      "frame_idx_b": 59,
+      "mean_cosine": 0.9213680550456047,
+      "matches": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "cosines": [
+        0.8962578773498535,
+        0.9528859853744507,
+        0.9405259490013123,
+        0.9875634908676147,
+        0.8077962398529053,
+        0.9533126354217529,
+        0.8912147283554077,
+        0.9413875341415405
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/15/0029.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/15/0059.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "72",
+      "frame_idx_a": 1,
+      "frame_idx_b": 31,
+      "mean_cosine": 0.9039827808737755,
+      "matches": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "cosines": [
+        0.9221797585487366,
+        0.9657362699508667,
+        0.8775525093078613,
+        0.8449205160140991,
+        0.8151950836181641,
+        0.9602518081665039,
+        0.948711633682251,
+        0.8973146677017212
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/72/0001.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/72/0031.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "59",
+      "frame_idx_a": 40,
+      "frame_idx_b": 70,
+      "mean_cosine": 0.4316367134451866,
+      "matches": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "cosines": [
+        0.35856980085372925,
+        0.7617937326431274,
+        0.3834245800971985,
+        0.4852669835090637,
+        0.2957294285297394,
+        0.5485398769378662,
+        0.3067336976528168,
+        0.31303560733795166
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/59/0040.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/59/0070.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "38",
+      "frame_idx_a": 51,
+      "frame_idx_b": 81,
+      "mean_cosine": 0.9620823487639427,
+      "matches": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "cosines": [
+        0.9760818481445312,
+        0.9415560364723206,
+        0.9694464206695557,
+        0.962806761264801,
+        0.972861647605896,
+        0.966586172580719,
+        0.9339171648025513,
+        0.973402738571167
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/38/0051.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/38/0081.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "42",
+      "frame_idx_a": 34,
+      "frame_idx_b": 64,
+      "mean_cosine": 0.9207035601139069,
+      "matches": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "cosines": [
+        0.9441251158714294,
+        0.9389992356300354,
+        0.9444985389709473,
+        0.7631750702857971,
+        0.9339789152145386,
+        0.9360999464988708,
+        0.9387544989585876,
+        0.9659971594810486
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/42/0034.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/42/0064.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "62",
+      "frame_idx_a": 8,
+      "frame_idx_b": 38,
+      "mean_cosine": 0.7703617066144943,
+      "matches": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "cosines": [
+        0.6870357990264893,
+        0.8139565587043762,
+        0.7164863348007202,
+        0.7721068859100342,
+        0.7493399977684021,
+        0.7070237994194031,
+        0.9141629934310913,
+        0.8027812838554382
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/62/0008.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/62/0038.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "25",
+      "frame_idx_a": 27,
+      "frame_idx_b": 57,
+      "mean_cosine": 0.8696995005011559,
+      "matches": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "cosines": [
+        0.9474232792854309,
+        0.7995553612709045,
+        0.8723801970481873,
+        0.849777340888977,
+        0.9731464385986328,
+        0.8486194610595703,
+        0.7686121463775635,
+        0.8980817794799805
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/25/0027.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/25/0057.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "56",
+      "frame_idx_a": 36,
+      "frame_idx_b": 66,
+      "mean_cosine": 0.6602530553936958,
+      "matches": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "cosines": [
+        0.5552003979682922,
+        0.6998147964477539,
+        0.6742377281188965,
+        0.7867641448974609,
+        0.5402145385742188,
+        0.7076081037521362,
+        0.6739723682403564,
+        0.6442123651504517
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/56/0036.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/56/0066.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "76",
+      "frame_idx_a": 40,
+      "frame_idx_b": 70,
+      "mean_cosine": 0.8692921474575996,
+      "matches": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "cosines": [
+        0.8130276203155518,
+        0.8827123641967773,
+        0.9167220592498779,
+        0.7551131248474121,
+        0.8394969701766968,
+        0.869282603263855,
+        0.9604190587997437,
+        0.9175633788108826
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/76/0040.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/76/0070.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "1",
+      "frame_idx_a": 13,
+      "frame_idx_b": 43,
+      "mean_cosine": 0.9081926941871643,
+      "matches": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "cosines": [
+        0.8966840505599976,
+        0.8745601773262024,
+        0.9141520261764526,
+        0.9030857086181641,
+        0.9056370258331299,
+        0.898566484451294,
+        0.9370198249816895,
+        0.9358362555503845
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/1/0013.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/1/0043.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "70",
+      "frame_idx_a": 41,
+      "frame_idx_b": 71,
+      "mean_cosine": 0.6413370333611965,
+      "matches": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "cosines": [
+        0.9437161684036255,
+        0.5394526720046997,
+        0.7812731266021729,
+        0.5601849555969238,
+        0.604921817779541,
+        0.3844798505306244,
+        0.7068634033203125,
+        0.6098042726516724
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/70/0041.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/70/0071.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "53",
+      "frame_idx_a": 31,
+      "frame_idx_b": 61,
+      "mean_cosine": 0.9625329524278641,
+      "matches": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "cosines": [
+        0.9592686891555786,
+        0.9583882093429565,
+        0.9569635391235352,
+        0.9586494565010071,
+        0.9648005962371826,
+        0.9609662890434265,
+        0.968987226486206,
+        0.97223961353302
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/53/0031.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/53/0061.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "18",
+      "frame_idx_a": 25,
+      "frame_idx_b": 55,
+      "mean_cosine": 0.9290833845734596,
+      "matches": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "cosines": [
+        0.9559215903282166,
+        0.9333821535110474,
+        0.9005210399627686,
+        0.9307488203048706,
+        0.9263477325439453,
+        0.9359147548675537,
+        0.9682369828224182,
+        0.8815940022468567
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/18/0025.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/18/0055.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "67",
+      "frame_idx_a": 58,
+      "frame_idx_b": 88,
+      "mean_cosine": 0.8264845013618469,
+      "matches": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "cosines": [
+        0.8393281102180481,
+        0.8626453876495361,
+        0.6009670495986938,
+        0.9860097169876099,
+        0.8134674429893494,
+        0.8288028836250305,
+        0.8371713161468506,
+        0.843484103679657
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/67/0058.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/67/0088.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "19",
+      "frame_idx_a": 9,
+      "frame_idx_b": 39,
+      "mean_cosine": 0.9085964038968086,
+      "matches": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "cosines": [
+        0.977972149848938,
+        0.9296298623085022,
+        0.7989292144775391,
+        0.9331181645393372,
+        0.9895915389060974,
+        0.9592586755752563,
+        0.9542804956436157,
+        0.7259911298751831
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/19/0009.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/19/0039.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "20",
+      "frame_idx_a": 16,
+      "frame_idx_b": 46,
+      "mean_cosine": 0.8887356147170067,
+      "matches": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "cosines": [
+        0.8553899526596069,
+        0.9076334834098816,
+        0.9471768140792847,
+        0.8748030662536621,
+        0.9162538051605225,
+        0.7461647987365723,
+        0.9421534538269043,
+        0.9203095436096191
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/20/0016.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/20/0046.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "43",
+      "frame_idx_a": 8,
+      "frame_idx_b": 38,
+      "mean_cosine": 0.687009297311306,
+      "matches": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "cosines": [
+        0.6515315771102905,
+        0.5312713384628296,
+        0.9450123310089111,
+        0.4033634662628174,
+        0.717159628868103,
+        0.9237396717071533,
+        0.42247921228408813,
+        0.9015171527862549
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/43/0008.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/43/0038.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "47",
+      "frame_idx_a": 15,
+      "frame_idx_b": 45,
+      "mean_cosine": 0.836370013654232,
+      "matches": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "cosines": [
+        0.8140636682510376,
+        0.8753024339675903,
+        0.9035264849662781,
+        0.6511759757995605,
+        0.9274184107780457,
+        0.9061092734336853,
+        0.8665601015090942,
+        0.7468037605285645
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/47/0015.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/47/0045.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "33",
+      "frame_idx_a": 35,
+      "frame_idx_b": 65,
+      "mean_cosine": 0.9826589077711105,
+      "matches": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "cosines": [
+        0.9870470762252808,
+        0.9898029565811157,
+        0.9834820628166199,
+        0.9796442985534668,
+        0.9821449518203735,
+        0.9701420068740845,
+        0.9805766940116882,
+        0.9884312152862549
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/33/0035.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/33/0065.png"
+    },
+    {
+      "domain": "human",
+      "task": "basic_pick_place",
+      "episode_id": "61",
+      "frame_idx_a": 34,
+      "frame_idx_b": 64,
+      "mean_cosine": 0.9049260839819908,
+      "matches": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "cosines": [
+        0.8897104859352112,
+        0.8713498115539551,
+        0.7248266935348511,
+        0.9729365110397339,
+        0.9303511381149292,
+        0.9519983530044556,
+        0.9550126791000366,
+        0.9432229995727539
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/61/0034.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/human_frames/basic_pick_place/61/0064.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the cupcake from the cutting board and place it in the pan_560301c8-ab43-4669-bb34-2c65d62e3de4",
+      "frame_idx_a": 1,
+      "frame_idx_b": 31,
+      "mean_cosine": 0.5523849502205849,
+      "matches": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "cosines": [
+        0.39784371852874756,
+        0.5295625329017639,
+        0.48593610525131226,
+        0.4304955005645752,
+        0.5209630727767944,
+        0.9118912816047668,
+        0.5785375833511353,
+        0.5638498067855835
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the cutting board and place it in the pan_560301c8-ab43-4669-bb34-2c65d62e3de4/0001.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the cutting board and place it in the pan_560301c8-ab43-4669-bb34-2c65d62e3de4/0031.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_a45795c2-539d-42ad-9bec-527046e49f6c",
+      "frame_idx_a": 7,
+      "frame_idx_b": 37,
+      "mean_cosine": 0.8727167248725891,
+      "matches": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "cosines": [
+        0.9366338849067688,
+        0.9872470498085022,
+        0.6473329067230225,
+        0.9425508975982666,
+        0.8674430847167969,
+        0.9887917041778564,
+        0.6477870941162109,
+        0.9639471769332886
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_a45795c2-539d-42ad-9bec-527046e49f6c/0007.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_a45795c2-539d-42ad-9bec-527046e49f6c/0037.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the bell pepper from the cutting board and place it in the pan_5cf6f1a7-bcb6-4380-bfab-404f5fe51a39",
+      "frame_idx_a": 18,
+      "frame_idx_b": 48,
+      "mean_cosine": 0.8899748101830482,
+      "matches": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "cosines": [
+        0.9048876762390137,
+        0.8504876494407654,
+        0.8518531322479248,
+        0.9399394989013672,
+        0.9666261672973633,
+        0.7648068070411682,
+        0.9560165405273438,
+        0.8851810097694397
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the cutting board and place it in the pan_5cf6f1a7-bcb6-4380-bfab-404f5fe51a39/0018.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the cutting board and place it in the pan_5cf6f1a7-bcb6-4380-bfab-404f5fe51a39/0048.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the croissant from the cutting board and place it in the pan_d1a38641-cb35-4351-bcda-d6576ca4ce9d",
+      "frame_idx_a": 2,
+      "frame_idx_b": 32,
+      "mean_cosine": 0.931893602013588,
+      "matches": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "cosines": [
+        0.932539701461792,
+        0.8800871968269348,
+        0.8899182677268982,
+        0.9517160654067993,
+        0.9529712200164795,
+        0.9562606811523438,
+        0.9470043182373047,
+        0.9446513652801514
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the cutting board and place it in the pan_d1a38641-cb35-4351-bcda-d6576ca4ce9d/0002.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the cutting board and place it in the pan_d1a38641-cb35-4351-bcda-d6576ca4ce9d/0032.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_ecb70f65-64f9-4d19-ae64-2a8fb4141e00",
+      "frame_idx_a": 2,
+      "frame_idx_b": 32,
+      "mean_cosine": 0.9662499353289604,
+      "matches": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "cosines": [
+        0.9448464512825012,
+        0.9645518064498901,
+        0.9690908193588257,
+        0.9899215698242188,
+        0.9619048237800598,
+        0.9677215814590454,
+        0.9706204533576965,
+        0.9613419771194458
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_ecb70f65-64f9-4d19-ae64-2a8fb4141e00/0002.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_ecb70f65-64f9-4d19-ae64-2a8fb4141e00/0032.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the croissant from the tray and place it in the pot_79bec8ec-6874-4a4f-81d8-183d4403d7e5",
+      "frame_idx_a": 15,
+      "frame_idx_b": 45,
+      "mean_cosine": 0.9276240393519402,
+      "matches": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "cosines": [
+        0.8881382942199707,
+        0.9345090985298157,
+        0.8330838680267334,
+        0.9509660005569458,
+        0.957848072052002,
+        0.9461336135864258,
+        0.9543575048446655,
+        0.9559558629989624
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the tray and place it in the pot_79bec8ec-6874-4a4f-81d8-183d4403d7e5/0015.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the tray and place it in the pot_79bec8ec-6874-4a4f-81d8-183d4403d7e5/0045.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the cupcake from the cutting board and place it in the pan_d951888a-f853-4741-ad4d-bf6bb77d3df8",
+      "frame_idx_a": 2,
+      "frame_idx_b": 32,
+      "mean_cosine": 0.9495292976498604,
+      "matches": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "cosines": [
+        0.9851081371307373,
+        0.9903237819671631,
+        0.8436460494995117,
+        0.9907482862472534,
+        0.9836215972900391,
+        0.9786310195922852,
+        0.8525212407112122,
+        0.9716342687606812
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the cutting board and place it in the pan_d951888a-f853-4741-ad4d-bf6bb77d3df8/0002.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the cutting board and place it in the pan_d951888a-f853-4741-ad4d-bf6bb77d3df8/0032.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_25bc2012-61af-42e6-926f-12eaa7c66350",
+      "frame_idx_a": 17,
+      "frame_idx_b": 47,
+      "mean_cosine": 0.9322899132966995,
+      "matches": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "cosines": [
+        0.9511349201202393,
+        0.8890678882598877,
+        0.9902405142784119,
+        0.9802125692367554,
+        0.8491619825363159,
+        0.9839745163917542,
+        0.9205752611160278,
+        0.8939516544342041
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_25bc2012-61af-42e6-926f-12eaa7c66350/0017.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_25bc2012-61af-42e6-926f-12eaa7c66350/0047.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the cupcake from the tray and place it in the pot_ed925aed-313b-420b-aa5c-9297f4af334c",
+      "frame_idx_a": 4,
+      "frame_idx_b": 34,
+      "mean_cosine": 0.960377000272274,
+      "matches": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "cosines": [
+        0.9717850685119629,
+        0.9450587630271912,
+        0.9504605531692505,
+        0.9476680159568787,
+        0.9786944389343262,
+        0.9447853565216064,
+        0.9742157459259033,
+        0.970348060131073
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the tray and place it in the pot_ed925aed-313b-420b-aa5c-9297f4af334c/0004.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the tray and place it in the pot_ed925aed-313b-420b-aa5c-9297f4af334c/0034.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_9e3e0464-02b2-43c0-acf7-e97266b5ef1a",
+      "frame_idx_a": 4,
+      "frame_idx_b": 34,
+      "mean_cosine": 0.740408144891262,
+      "matches": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "cosines": [
+        0.43246984481811523,
+        0.8055985569953918,
+        0.882564902305603,
+        0.9815022945404053,
+        0.8700457215309143,
+        0.7390062808990479,
+        0.8719490170478821,
+        0.3401285409927368
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_9e3e0464-02b2-43c0-acf7-e97266b5ef1a/0004.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_9e3e0464-02b2-43c0-acf7-e97266b5ef1a/0034.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the can from the cutting board and place it in the cardboard box_5ae33cf7-11aa-436c-8ee7-fbfa67bf8761",
+      "frame_idx_a": 15,
+      "frame_idx_b": 45,
+      "mean_cosine": 0.7898915112018585,
+      "matches": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "cosines": [
+        0.5812344551086426,
+        0.9730104207992554,
+        0.673139750957489,
+        0.7691124677658081,
+        0.9432445764541626,
+        0.9786248803138733,
+        0.417948842048645,
+        0.9828166961669922
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the can from the cutting board and place it in the cardboard box_5ae33cf7-11aa-436c-8ee7-fbfa67bf8761/0015.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the can from the cutting board and place it in the cardboard box_5ae33cf7-11aa-436c-8ee7-fbfa67bf8761/0045.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the croissant from the cutting board and place it in the cardboard box_d52225d7-ced8-40e0-92ab-a13c73ef8364",
+      "frame_idx_a": 17,
+      "frame_idx_b": 47,
+      "mean_cosine": 0.9274924322962761,
+      "matches": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "cosines": [
+        0.9554730653762817,
+        0.9159191250801086,
+        0.870697021484375,
+        0.8891231417655945,
+        0.9470424652099609,
+        0.9662313461303711,
+        0.8803234696388245,
+        0.9951298236846924
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the cutting board and place it in the cardboard box_d52225d7-ced8-40e0-92ab-a13c73ef8364/0017.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the cutting board and place it in the cardboard box_d52225d7-ced8-40e0-92ab-a13c73ef8364/0047.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the croissant from the cutting board and place it in the pan_d99831f2-cb6f-4de0-8c5d-244fff635d0e",
+      "frame_idx_a": 5,
+      "frame_idx_b": 35,
+      "mean_cosine": 0.9638612493872643,
+      "matches": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "cosines": [
+        0.9811593294143677,
+        0.9777312874794006,
+        0.9429434537887573,
+        0.9567365646362305,
+        0.9804799556732178,
+        0.9683209657669067,
+        0.9578901529312134,
+        0.94562828540802
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the cutting board and place it in the pan_d99831f2-cb6f-4de0-8c5d-244fff635d0e/0005.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the cutting board and place it in the pan_d99831f2-cb6f-4de0-8c5d-244fff635d0e/0035.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the bell pepper from the cutting board and place it in the cardboard box_7be3adbf-e9df-485e-abfb-88a5f166cbca",
+      "frame_idx_a": 8,
+      "frame_idx_b": 38,
+      "mean_cosine": 0.9542869925498962,
+      "matches": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "cosines": [
+        0.9808816909790039,
+        0.9429274201393127,
+        0.9696482419967651,
+        0.9752581119537354,
+        0.9770644903182983,
+        0.8656898140907288,
+        0.9521306753158569,
+        0.9706954956054688
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the cutting board and place it in the cardboard box_7be3adbf-e9df-485e-abfb-88a5f166cbca/0008.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the cutting board and place it in the cardboard box_7be3adbf-e9df-485e-abfb-88a5f166cbca/0038.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the bell pepper from the cutting board and place it in the pan_98ebcecf-7538-4f53-8caf-22df5c073663",
+      "frame_idx_a": 16,
+      "frame_idx_b": 46,
+      "mean_cosine": 0.9307424947619438,
+      "matches": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "cosines": [
+        0.9662100076675415,
+        0.8076321482658386,
+        0.9042741060256958,
+        0.9780556559562683,
+        0.9534584283828735,
+        0.9645107984542847,
+        0.9147865772247314,
+        0.9570122361183167
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the cutting board and place it in the pan_98ebcecf-7538-4f53-8caf-22df5c073663/0016.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the cutting board and place it in the pan_98ebcecf-7538-4f53-8caf-22df5c073663/0046.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the croissant from the cutting board and place it in the pan_1300147b-52e0-4c8c-a4e2-33f6d959ca72",
+      "frame_idx_a": 19,
+      "frame_idx_b": 49,
+      "mean_cosine": 0.8518287837505341,
+      "matches": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "cosines": [
+        0.9465353488922119,
+        0.986687183380127,
+        0.6063751578330994,
+        0.8284243941307068,
+        0.9927393198013306,
+        0.5341339111328125,
+        0.9402385354042053,
+        0.979496419429779
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the cutting board and place it in the pan_1300147b-52e0-4c8c-a4e2-33f6d959ca72/0019.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the cutting board and place it in the pan_1300147b-52e0-4c8c-a4e2-33f6d959ca72/0049.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the eggplant from the cutting board and place it in the pan_02d51a1b-d04a-4e8b-a45d-c08ddea3c355",
+      "frame_idx_a": 13,
+      "frame_idx_b": 43,
+      "mean_cosine": 0.9539000019431114,
+      "matches": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "cosines": [
+        0.960887610912323,
+        0.9470608234405518,
+        0.9007123708724976,
+        0.9589207768440247,
+        0.9898052215576172,
+        0.9611914753913879,
+        0.9642279148101807,
+        0.9483938217163086
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the eggplant from the cutting board and place it in the pan_02d51a1b-d04a-4e8b-a45d-c08ddea3c355/0013.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the eggplant from the cutting board and place it in the pan_02d51a1b-d04a-4e8b-a45d-c08ddea3c355/0043.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the eggplant from the tray and place it in the pot_341b94de-f07f-4b82-824e-bd54d29d4abc",
+      "frame_idx_a": 6,
+      "frame_idx_b": 36,
+      "mean_cosine": 0.7824520096182823,
+      "matches": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "cosines": [
+        0.9412063360214233,
+        0.7677026987075806,
+        0.7671597003936768,
+        0.9721797108650208,
+        0.9361459016799927,
+        0.9366089701652527,
+        0.6843066811561584,
+        0.2543060779571533
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the eggplant from the tray and place it in the pot_341b94de-f07f-4b82-824e-bd54d29d4abc/0006.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the eggplant from the tray and place it in the pot_341b94de-f07f-4b82-824e-bd54d29d4abc/0036.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_92749ad4-1317-4ff2-8336-6bbec7ff36fd",
+      "frame_idx_a": 17,
+      "frame_idx_b": 47,
+      "mean_cosine": 0.9325229749083519,
+      "matches": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "cosines": [
+        0.8831894397735596,
+        0.981246829032898,
+        0.9793745279312134,
+        0.8949034214019775,
+        0.9422528743743896,
+        0.9875624775886536,
+        0.8710559606552124,
+        0.9205982685089111
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_92749ad4-1317-4ff2-8336-6bbec7ff36fd/0017.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_92749ad4-1317-4ff2-8336-6bbec7ff36fd/0047.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the croissant from the tray and place it in the pot_6c21b791-41f8-497a-a866-3d91838d4045",
+      "frame_idx_a": 6,
+      "frame_idx_b": 36,
+      "mean_cosine": 0.8498279601335526,
+      "matches": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "cosines": [
+        0.571042001247406,
+        0.9672391414642334,
+        0.7534152865409851,
+        0.9478766918182373,
+        0.9705160856246948,
+        0.9487531185150146,
+        0.7511445879936218,
+        0.8886367678642273
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the tray and place it in the pot_6c21b791-41f8-497a-a866-3d91838d4045/0006.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the tray and place it in the pot_6c21b791-41f8-497a-a866-3d91838d4045/0036.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_9859abf2-cf65-4836-b037-8bf088ba7275",
+      "frame_idx_a": 9,
+      "frame_idx_b": 39,
+      "mean_cosine": 0.9673675149679184,
+      "matches": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "cosines": [
+        0.9861794710159302,
+        0.9848314523696899,
+        0.9728906154632568,
+        0.9775793552398682,
+        0.9724656343460083,
+        0.8903340101242065,
+        0.9773657321929932,
+        0.977293848991394
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_9859abf2-cf65-4836-b037-8bf088ba7275/0009.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_9859abf2-cf65-4836-b037-8bf088ba7275/0039.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_e555d5f9-cb42-4759-aab5-ed6424a5528c",
+      "frame_idx_a": 12,
+      "frame_idx_b": 42,
+      "mean_cosine": 0.7847129814326763,
+      "matches": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "cosines": [
+        0.958011269569397,
+        0.34968101978302,
+        0.9762247800827026,
+        0.836356520652771,
+        0.7609525322914124,
+        0.9622617363929749,
+        0.970797598361969,
+        0.4634183943271637
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_e555d5f9-cb42-4759-aab5-ed6424a5528c/0012.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_e555d5f9-cb42-4759-aab5-ed6424a5528c/0042.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the croissant from the tray and place it in the pot_ddce359c-cc02-4d03-bba5-37f246bc81fd",
+      "frame_idx_a": 11,
+      "frame_idx_b": 41,
+      "mean_cosine": 0.9305694028735161,
+      "matches": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "cosines": [
+        0.9695550799369812,
+        0.9596877098083496,
+        0.9939174652099609,
+        0.7416614294052124,
+        0.9587520956993103,
+        0.9211382269859314,
+        0.9517819881439209,
+        0.9480612277984619
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the tray and place it in the pot_ddce359c-cc02-4d03-bba5-37f246bc81fd/0011.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the tray and place it in the pot_ddce359c-cc02-4d03-bba5-37f246bc81fd/0041.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_28cce1e3-bfd8-44f0-9705-3c11ad2d0649",
+      "frame_idx_a": 14,
+      "frame_idx_b": 44,
+      "mean_cosine": 0.9158544391393661,
+      "matches": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "cosines": [
+        0.78995680809021,
+        0.938805341720581,
+        0.9207950830459595,
+        0.9673586487770081,
+        0.9431191086769104,
+        0.8459621071815491,
+        0.9667928218841553,
+        0.9540455937385559
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_28cce1e3-bfd8-44f0-9705-3c11ad2d0649/0014.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_28cce1e3-bfd8-44f0-9705-3c11ad2d0649/0044.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the cupcake from the tray and place it in the pot_9dd9db48-16b4-46ae-8e1c-cc97e6d26138",
+      "frame_idx_a": 16,
+      "frame_idx_b": 46,
+      "mean_cosine": 0.906744010746479,
+      "matches": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "cosines": [
+        0.877507209777832,
+        0.9480839967727661,
+        0.942179262638092,
+        0.829217791557312,
+        0.9033123254776001,
+        0.9151391386985779,
+        0.9157834053039551,
+        0.922728955745697
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the tray and place it in the pot_9dd9db48-16b4-46ae-8e1c-cc97e6d26138/0016.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the tray and place it in the pot_9dd9db48-16b4-46ae-8e1c-cc97e6d26138/0046.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_dcdbf721-6537-4e8e-a52f-77a0f13e467b",
+      "frame_idx_a": 14,
+      "frame_idx_b": 44,
+      "mean_cosine": 0.9560885056853294,
+      "matches": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "cosines": [
+        0.9945827126502991,
+        0.9778583645820618,
+        0.8387024402618408,
+        0.974328339099884,
+        0.9590487480163574,
+        0.9554964303970337,
+        0.9629989862442017,
+        0.985692024230957
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_dcdbf721-6537-4e8e-a52f-77a0f13e467b/0014.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the cutting board and place it in the cardboard box_dcdbf721-6537-4e8e-a52f-77a0f13e467b/0044.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the cupcake from the tray and place it in the pot_7b1299e3-55b2-4384-9c56-c8d399488832",
+      "frame_idx_a": 3,
+      "frame_idx_b": 33,
+      "mean_cosine": 0.9152650907635689,
+      "matches": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "cosines": [
+        0.937734067440033,
+        0.9881172776222229,
+        0.9692372679710388,
+        0.743097722530365,
+        0.9441916942596436,
+        0.8987746238708496,
+        0.9330814480781555,
+        0.9078866243362427
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the tray and place it in the pot_7b1299e3-55b2-4384-9c56-c8d399488832/0003.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the cupcake from the tray and place it in the pot_7b1299e3-55b2-4384-9c56-c8d399488832/0033.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the croissant from the tray and place it in the pot_18d42eeb-4fb9-49a2-9768-18fb0b2836dd",
+      "frame_idx_a": 7,
+      "frame_idx_b": 37,
+      "mean_cosine": 0.7629090845584869,
+      "matches": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "cosines": [
+        0.8714647889137268,
+        0.875686526298523,
+        0.40476179122924805,
+        0.8657935857772827,
+        0.889100968837738,
+        0.4423626661300659,
+        0.9522452354431152,
+        0.8018571138381958
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the tray and place it in the pot_18d42eeb-4fb9-49a2-9768-18fb0b2836dd/0007.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the tray and place it in the pot_18d42eeb-4fb9-49a2-9768-18fb0b2836dd/0037.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the croissant from the cutting board and place it in the pan_e9b8d05b-4abc-463a-a6ed-5892fc84b431",
+      "frame_idx_a": 7,
+      "frame_idx_b": 37,
+      "mean_cosine": 0.9595027193427086,
+      "matches": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "cosines": [
+        0.9372216463088989,
+        0.9697132110595703,
+        0.9572639465332031,
+        0.9505720138549805,
+        0.9904375672340393,
+        0.9446381330490112,
+        0.9483076333999634,
+        0.977867603302002
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the cutting board and place it in the pan_e9b8d05b-4abc-463a-a6ed-5892fc84b431/0007.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the croissant from the cutting board and place it in the pan_e9b8d05b-4abc-463a-a6ed-5892fc84b431/0037.png"
+    },
+    {
+      "domain": "robot",
+      "task": "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env",
+      "episode_id": "success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_d8ac1b81-ad55-4a7d-89c3-97a4ea2f1be0",
+      "frame_idx_a": 2,
+      "frame_idx_b": 32,
+      "mean_cosine": 0.8988846763968468,
+      "matches": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "cosines": [
+        0.9589449167251587,
+        0.9095401763916016,
+        0.9195883274078369,
+        0.9119827747344971,
+        0.8472156524658203,
+        0.9341850280761719,
+        0.8281838297843933,
+        0.8814367055892944
+      ],
+      "path_a": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_d8ac1b81-ad55-4a7d-89c3-97a4ea2f1be0/0002.png",
+      "path_b": "/home/kding/data/kding/locomotion/htc/slot_extractor/data/robot_frames/run1_top3/gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env/success1_unlocked_waist: pick the bell pepper from the tray and place it in the pot_d8ac1b81-ad55-4a7d-89c3-97a4ea2f1be0/0032.png"
+    }
+  ]
+}

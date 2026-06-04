@@ -1,0 +1,37 @@
+model:
+  num_slots: 8
+  slot_dim: 256
+  num_iterations: 3
+  decoder_hidden_dim: 512
+  image_size: 224
+  patch_grid_size: 16
+  slot_mlp_hidden_dim: 1024
+  dinov2_path: /home/kding/data/kding/locomotion/htc/ckpts/dinov2-large
+  patch_layer_index: -2
+
+data:
+  combined_csv: data/meta/combined_frames.csv
+  image_size: 224
+  batch_size: 32
+  num_workers: 4
+  pin_memory: true
+  drop_last: true
+
+train:
+  epochs: 30
+  lr: 0.0004
+  warmup_steps: 1000
+  weight_decay: 0.0001
+  grad_clip: 1.0
+  amp_dtype: bfloat16
+  log_every: 50
+  ckpt_every: 1000
+  viz_every: 500
+  dry_run_steps: 100
+  tensorboard: false
+  seed: 42
+
+output:
+  ckpt_dir: ckpts/slot8_d256
+  log_dir: logs/slot8_d256
+  viz_dir: viz/slot8_d256

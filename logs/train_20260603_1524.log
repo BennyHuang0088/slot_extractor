@@ -1,0 +1,210 @@
+model_target=DINOv2 hidden_states[-2] without CLS token
+dataset_size=9784 steps_per_epoch=305 epochs=30 total_steps=9150 batch_size=32 num_workers=0 device=cuda
+epoch=1 step=1/9150 loss=3.732736 slot_usage_entropy=2.0793 patch_entropy=2.0588 mean_max_mass=0.1678 robot_ratio=0.625 human_ratio=0.375 lr=8.000000e-07
+saved_viz step=1 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=1 step=50/9150 loss=3.629299 slot_usage_entropy=2.0794 patch_entropy=2.0687 mean_max_mass=0.1550 robot_ratio=0.344 human_ratio=0.656 lr=2.040000e-05
+epoch=1 step=100/9150 loss=3.251941 slot_usage_entropy=2.0794 patch_entropy=2.0785 mean_max_mass=0.1333 robot_ratio=0.469 human_ratio=0.531 lr=4.040000e-05
+epoch=1 step=150/9150 loss=3.210554 slot_usage_entropy=2.0794 patch_entropy=2.0788 mean_max_mass=0.1322 robot_ratio=0.531 human_ratio=0.469 lr=6.040000e-05
+epoch=1 step=200/9150 loss=3.190059 slot_usage_entropy=2.0794 patch_entropy=2.0788 mean_max_mass=0.1319 robot_ratio=0.500 human_ratio=0.500 lr=8.040000e-05
+epoch=1 step=250/9150 loss=3.152106 slot_usage_entropy=2.0794 patch_entropy=2.0788 mean_max_mass=0.1320 robot_ratio=0.406 human_ratio=0.594 lr=1.004000e-04
+epoch=1 step=300/9150 loss=3.064203 slot_usage_entropy=2.0794 patch_entropy=2.0788 mean_max_mass=0.1317 robot_ratio=0.688 human_ratio=0.312 lr=1.204000e-04
+epoch=2 step=350/9150 loss=2.988210 slot_usage_entropy=2.0794 patch_entropy=2.0786 mean_max_mass=0.1327 robot_ratio=0.438 human_ratio=0.562 lr=1.404000e-04
+epoch=2 step=400/9150 loss=2.921771 slot_usage_entropy=2.0794 patch_entropy=2.0787 mean_max_mass=0.1326 robot_ratio=0.656 human_ratio=0.344 lr=1.604000e-04
+epoch=2 step=450/9150 loss=2.896598 slot_usage_entropy=2.0794 patch_entropy=2.0786 mean_max_mass=0.1327 robot_ratio=0.375 human_ratio=0.625 lr=1.804000e-04
+epoch=2 step=500/9150 loss=2.831905 slot_usage_entropy=2.0794 patch_entropy=2.0786 mean_max_mass=0.1328 robot_ratio=0.438 human_ratio=0.562 lr=2.004000e-04
+saved_viz step=500 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=2 step=550/9150 loss=2.764894 slot_usage_entropy=2.0794 patch_entropy=2.0787 mean_max_mass=0.1324 robot_ratio=0.562 human_ratio=0.438 lr=2.204000e-04
+epoch=2 step=600/9150 loss=2.654742 slot_usage_entropy=2.0794 patch_entropy=2.0783 mean_max_mass=0.1339 robot_ratio=0.531 human_ratio=0.469 lr=2.404000e-04
+epoch=3 step=650/9150 loss=2.655595 slot_usage_entropy=2.0794 patch_entropy=2.0782 mean_max_mass=0.1339 robot_ratio=0.406 human_ratio=0.594 lr=2.604000e-04
+epoch=3 step=700/9150 loss=2.648609 slot_usage_entropy=2.0794 patch_entropy=2.0772 mean_max_mass=0.1371 robot_ratio=0.531 human_ratio=0.469 lr=2.804000e-04
+epoch=3 step=750/9150 loss=2.523273 slot_usage_entropy=2.0794 patch_entropy=2.0759 mean_max_mass=0.1398 robot_ratio=0.438 human_ratio=0.562 lr=3.004000e-04
+epoch=3 step=800/9150 loss=2.576728 slot_usage_entropy=2.0792 patch_entropy=1.9502 mean_max_mass=0.2238 robot_ratio=0.469 human_ratio=0.531 lr=3.204000e-04
+epoch=3 step=850/9150 loss=2.550501 slot_usage_entropy=2.0791 patch_entropy=1.9119 mean_max_mass=0.2410 robot_ratio=0.469 human_ratio=0.531 lr=3.404000e-04
+epoch=3 step=900/9150 loss=2.326773 slot_usage_entropy=2.0781 patch_entropy=1.8034 mean_max_mass=0.2989 robot_ratio=0.594 human_ratio=0.406 lr=3.604000e-04
+epoch=4 step=950/9150 loss=2.510732 slot_usage_entropy=2.0754 patch_entropy=1.7911 mean_max_mass=0.3032 robot_ratio=0.562 human_ratio=0.438 lr=3.804000e-04
+epoch=4 step=1000/9150 loss=2.534019 slot_usage_entropy=2.0787 patch_entropy=1.7984 mean_max_mass=0.2996 robot_ratio=0.375 human_ratio=0.625 lr=4.000000e-04
+saved_viz step=1000 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=4 step=1050/9150 loss=2.459580 slot_usage_entropy=2.0780 patch_entropy=1.7910 mean_max_mass=0.3028 robot_ratio=0.344 human_ratio=0.656 lr=3.999629e-04
+epoch=4 step=1100/9150 loss=2.142531 slot_usage_entropy=2.0748 patch_entropy=1.7687 mean_max_mass=0.3124 robot_ratio=0.562 human_ratio=0.438 lr=3.998514e-04
+epoch=4 step=1150/9150 loss=2.365646 slot_usage_entropy=2.0773 patch_entropy=1.7340 mean_max_mass=0.3243 robot_ratio=0.438 human_ratio=0.562 lr=3.996658e-04
+epoch=4 step=1200/9150 loss=2.483902 slot_usage_entropy=2.0724 patch_entropy=1.6428 mean_max_mass=0.3614 robot_ratio=0.594 human_ratio=0.406 lr=3.994059e-04
+epoch=5 step=1250/9150 loss=2.226350 slot_usage_entropy=2.0780 patch_entropy=1.6291 mean_max_mass=0.3723 robot_ratio=0.625 human_ratio=0.375 lr=3.990720e-04
+epoch=5 step=1300/9150 loss=2.357084 slot_usage_entropy=2.0707 patch_entropy=1.5933 mean_max_mass=0.3887 robot_ratio=0.438 human_ratio=0.562 lr=3.986642e-04
+epoch=5 step=1350/9150 loss=2.307293 slot_usage_entropy=2.0711 patch_entropy=1.4897 mean_max_mass=0.4404 robot_ratio=0.656 human_ratio=0.344 lr=3.981826e-04
+epoch=5 step=1400/9150 loss=2.076953 slot_usage_entropy=2.0706 patch_entropy=1.5218 mean_max_mass=0.4111 robot_ratio=0.406 human_ratio=0.594 lr=3.976273e-04
+epoch=5 step=1450/9150 loss=2.273281 slot_usage_entropy=2.0678 patch_entropy=1.4273 mean_max_mass=0.4524 robot_ratio=0.562 human_ratio=0.438 lr=3.969986e-04
+epoch=5 step=1500/9150 loss=2.252223 slot_usage_entropy=2.0723 patch_entropy=1.4208 mean_max_mass=0.4557 robot_ratio=0.375 human_ratio=0.625 lr=3.962968e-04
+saved_viz step=1500 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=6 step=1550/9150 loss=2.153067 slot_usage_entropy=2.0650 patch_entropy=1.2956 mean_max_mass=0.4989 robot_ratio=0.625 human_ratio=0.375 lr=3.955220e-04
+epoch=6 step=1600/9150 loss=2.209617 slot_usage_entropy=2.0676 patch_entropy=1.3419 mean_max_mass=0.4893 robot_ratio=0.469 human_ratio=0.531 lr=3.946746e-04
+epoch=6 step=1650/9150 loss=2.230210 slot_usage_entropy=2.0741 patch_entropy=1.3635 mean_max_mass=0.4772 robot_ratio=0.438 human_ratio=0.562 lr=3.937549e-04
+epoch=6 step=1700/9150 loss=2.074544 slot_usage_entropy=2.0730 patch_entropy=1.4318 mean_max_mass=0.4425 robot_ratio=0.562 human_ratio=0.438 lr=3.927632e-04
+epoch=6 step=1750/9150 loss=2.266490 slot_usage_entropy=2.0727 patch_entropy=1.4047 mean_max_mass=0.4508 robot_ratio=0.625 human_ratio=0.375 lr=3.917000e-04
+epoch=6 step=1800/9150 loss=2.138061 slot_usage_entropy=2.0538 patch_entropy=1.3865 mean_max_mass=0.4742 robot_ratio=0.750 human_ratio=0.250 lr=3.905655e-04
+epoch=7 step=1850/9150 loss=1.981675 slot_usage_entropy=2.0699 patch_entropy=1.3916 mean_max_mass=0.4787 robot_ratio=0.531 human_ratio=0.469 lr=3.893602e-04
+epoch=7 step=1900/9150 loss=2.115263 slot_usage_entropy=2.0580 patch_entropy=1.2092 mean_max_mass=0.5300 robot_ratio=0.531 human_ratio=0.469 lr=3.880846e-04
+epoch=7 step=1950/9150 loss=1.975895 slot_usage_entropy=2.0698 patch_entropy=1.2253 mean_max_mass=0.5235 robot_ratio=0.562 human_ratio=0.438 lr=3.867391e-04
+epoch=7 step=2000/9150 loss=2.135895 slot_usage_entropy=2.0703 patch_entropy=1.2909 mean_max_mass=0.5118 robot_ratio=0.500 human_ratio=0.500 lr=3.853243e-04
+saved_viz step=2000 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=7 step=2050/9150 loss=1.977377 slot_usage_entropy=2.0725 patch_entropy=1.4093 mean_max_mass=0.4550 robot_ratio=0.406 human_ratio=0.594 lr=3.838406e-04
+epoch=7 step=2100/9150 loss=2.058038 slot_usage_entropy=2.0734 patch_entropy=1.4174 mean_max_mass=0.4599 robot_ratio=0.562 human_ratio=0.438 lr=3.822886e-04
+epoch=8 step=2150/9150 loss=2.175978 slot_usage_entropy=2.0587 patch_entropy=1.3555 mean_max_mass=0.4735 robot_ratio=0.562 human_ratio=0.438 lr=3.806689e-04
+epoch=8 step=2200/9150 loss=2.020846 slot_usage_entropy=2.0605 patch_entropy=1.4205 mean_max_mass=0.4573 robot_ratio=0.469 human_ratio=0.531 lr=3.789821e-04
+epoch=8 step=2250/9150 loss=2.381862 slot_usage_entropy=2.0651 patch_entropy=1.2781 mean_max_mass=0.5098 robot_ratio=0.469 human_ratio=0.531 lr=3.772288e-04
+epoch=8 step=2300/9150 loss=1.801349 slot_usage_entropy=2.0430 patch_entropy=1.2504 mean_max_mass=0.5249 robot_ratio=0.438 human_ratio=0.562 lr=3.754097e-04
+epoch=8 step=2350/9150 loss=1.975353 slot_usage_entropy=2.0737 patch_entropy=1.3147 mean_max_mass=0.5063 robot_ratio=0.469 human_ratio=0.531 lr=3.735254e-04
+epoch=8 step=2400/9150 loss=2.042722 slot_usage_entropy=2.0689 patch_entropy=1.2357 mean_max_mass=0.5325 robot_ratio=0.438 human_ratio=0.562 lr=3.715767e-04
+epoch=9 step=2450/9150 loss=2.047063 slot_usage_entropy=2.0642 patch_entropy=1.3553 mean_max_mass=0.4807 robot_ratio=0.594 human_ratio=0.406 lr=3.695642e-04
+epoch=9 step=2500/9150 loss=2.166116 slot_usage_entropy=2.0689 patch_entropy=1.3113 mean_max_mass=0.4988 robot_ratio=0.531 human_ratio=0.469 lr=3.674888e-04
+saved_viz step=2500 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=9 step=2550/9150 loss=1.926103 slot_usage_entropy=2.0539 patch_entropy=1.1477 mean_max_mass=0.5637 robot_ratio=0.688 human_ratio=0.312 lr=3.653511e-04
+epoch=9 step=2600/9150 loss=1.998694 slot_usage_entropy=2.0641 patch_entropy=1.2898 mean_max_mass=0.5099 robot_ratio=0.531 human_ratio=0.469 lr=3.631520e-04
+epoch=9 step=2650/9150 loss=1.794504 slot_usage_entropy=2.0568 patch_entropy=1.2358 mean_max_mass=0.5257 robot_ratio=0.562 human_ratio=0.438 lr=3.608923e-04
+epoch=9 step=2700/9150 loss=2.023293 slot_usage_entropy=2.0719 patch_entropy=1.4541 mean_max_mass=0.4414 robot_ratio=0.375 human_ratio=0.625 lr=3.585728e-04
+epoch=10 step=2750/9150 loss=2.222938 slot_usage_entropy=2.0730 patch_entropy=1.4648 mean_max_mass=0.4367 robot_ratio=0.406 human_ratio=0.594 lr=3.561945e-04
+epoch=10 step=2800/9150 loss=1.978014 slot_usage_entropy=2.0729 patch_entropy=1.4025 mean_max_mass=0.4610 robot_ratio=0.500 human_ratio=0.500 lr=3.537581e-04
+epoch=10 step=2850/9150 loss=1.786114 slot_usage_entropy=2.0657 patch_entropy=1.2726 mean_max_mass=0.5000 robot_ratio=0.500 human_ratio=0.500 lr=3.512646e-04
+epoch=10 step=2900/9150 loss=2.000545 slot_usage_entropy=2.0773 patch_entropy=1.2273 mean_max_mass=0.5300 robot_ratio=0.531 human_ratio=0.469 lr=3.487149e-04
+epoch=10 step=2950/9150 loss=1.672163 slot_usage_entropy=2.0608 patch_entropy=1.2173 mean_max_mass=0.5359 robot_ratio=0.562 human_ratio=0.438 lr=3.461100e-04
+epoch=10 step=3000/9150 loss=2.047372 slot_usage_entropy=2.0743 patch_entropy=1.1693 mean_max_mass=0.5554 robot_ratio=0.500 human_ratio=0.500 lr=3.434508e-04
+saved_viz step=3000 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=10 step=3050/9150 loss=1.978136 slot_usage_entropy=2.0701 patch_entropy=1.3789 mean_max_mass=0.4671 robot_ratio=0.625 human_ratio=0.375 lr=3.407383e-04
+epoch=11 step=3100/9150 loss=1.934643 slot_usage_entropy=2.0714 patch_entropy=1.3173 mean_max_mass=0.4986 robot_ratio=0.375 human_ratio=0.625 lr=3.379735e-04
+epoch=11 step=3150/9150 loss=1.965534 slot_usage_entropy=2.0657 patch_entropy=1.3152 mean_max_mass=0.4959 robot_ratio=0.500 human_ratio=0.500 lr=3.351575e-04
+epoch=11 step=3200/9150 loss=2.002339 slot_usage_entropy=2.0656 patch_entropy=1.2154 mean_max_mass=0.5384 robot_ratio=0.469 human_ratio=0.531 lr=3.322913e-04
+epoch=11 step=3250/9150 loss=1.914220 slot_usage_entropy=2.0626 patch_entropy=1.3250 mean_max_mass=0.4947 robot_ratio=0.438 human_ratio=0.562 lr=3.293759e-04
+epoch=11 step=3300/9150 loss=1.856607 slot_usage_entropy=2.0760 patch_entropy=1.3441 mean_max_mass=0.4896 robot_ratio=0.375 human_ratio=0.625 lr=3.264125e-04
+epoch=11 step=3350/9150 loss=1.820488 slot_usage_entropy=2.0709 patch_entropy=1.2626 mean_max_mass=0.5151 robot_ratio=0.438 human_ratio=0.562 lr=3.234021e-04
+epoch=12 step=3400/9150 loss=1.840875 slot_usage_entropy=2.0711 patch_entropy=1.3586 mean_max_mass=0.4760 robot_ratio=0.594 human_ratio=0.406 lr=3.203459e-04
+epoch=12 step=3450/9150 loss=1.832516 slot_usage_entropy=2.0648 patch_entropy=1.3720 mean_max_mass=0.4604 robot_ratio=0.500 human_ratio=0.500 lr=3.172450e-04
+epoch=12 step=3500/9150 loss=1.835882 slot_usage_entropy=2.0731 patch_entropy=1.3209 mean_max_mass=0.4948 robot_ratio=0.375 human_ratio=0.625 lr=3.141005e-04
+saved_viz step=3500 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=12 step=3550/9150 loss=1.774006 slot_usage_entropy=2.0683 patch_entropy=1.2990 mean_max_mass=0.4983 robot_ratio=0.594 human_ratio=0.406 lr=3.109136e-04
+epoch=12 step=3600/9150 loss=1.706242 slot_usage_entropy=2.0601 patch_entropy=1.2360 mean_max_mass=0.5270 robot_ratio=0.438 human_ratio=0.562 lr=3.076856e-04
+epoch=12 step=3650/9150 loss=1.906707 slot_usage_entropy=2.0730 patch_entropy=1.3056 mean_max_mass=0.5139 robot_ratio=0.625 human_ratio=0.375 lr=3.044175e-04
+epoch=13 step=3700/9150 loss=1.990888 slot_usage_entropy=2.0643 patch_entropy=1.4234 mean_max_mass=0.4594 robot_ratio=0.375 human_ratio=0.625 lr=3.011107e-04
+epoch=13 step=3750/9150 loss=1.807741 slot_usage_entropy=2.0709 patch_entropy=1.4574 mean_max_mass=0.4365 robot_ratio=0.281 human_ratio=0.719 lr=2.977663e-04
+epoch=13 step=3800/9150 loss=1.873408 slot_usage_entropy=2.0647 patch_entropy=1.1724 mean_max_mass=0.5539 robot_ratio=0.469 human_ratio=0.531 lr=2.943856e-04
+epoch=13 step=3850/9150 loss=1.985300 slot_usage_entropy=2.0607 patch_entropy=1.3215 mean_max_mass=0.4927 robot_ratio=0.438 human_ratio=0.562 lr=2.909698e-04
+epoch=13 step=3900/9150 loss=1.793428 slot_usage_entropy=2.0735 patch_entropy=1.2746 mean_max_mass=0.5150 robot_ratio=0.594 human_ratio=0.406 lr=2.875202e-04
+epoch=13 step=3950/9150 loss=1.740525 slot_usage_entropy=2.0616 patch_entropy=1.2709 mean_max_mass=0.5078 robot_ratio=0.469 human_ratio=0.531 lr=2.840381e-04
+epoch=14 step=4000/9150 loss=1.833309 slot_usage_entropy=2.0174 patch_entropy=1.2341 mean_max_mass=0.5320 robot_ratio=0.688 human_ratio=0.312 lr=2.805248e-04
+saved_viz step=4000 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=14 step=4050/9150 loss=1.951875 slot_usage_entropy=2.0623 patch_entropy=1.2229 mean_max_mass=0.5307 robot_ratio=0.594 human_ratio=0.406 lr=2.769816e-04
+epoch=14 step=4100/9150 loss=1.878192 slot_usage_entropy=2.0577 patch_entropy=1.3916 mean_max_mass=0.4614 robot_ratio=0.469 human_ratio=0.531 lr=2.734098e-04
+epoch=14 step=4150/9150 loss=1.785299 slot_usage_entropy=2.0666 patch_entropy=1.2693 mean_max_mass=0.5103 robot_ratio=0.438 human_ratio=0.562 lr=2.698107e-04
+epoch=14 step=4200/9150 loss=1.811533 slot_usage_entropy=2.0705 patch_entropy=1.3044 mean_max_mass=0.4976 robot_ratio=0.594 human_ratio=0.406 lr=2.661857e-04
+epoch=14 step=4250/9150 loss=1.815293 slot_usage_entropy=2.0658 patch_entropy=1.2262 mean_max_mass=0.5408 robot_ratio=0.469 human_ratio=0.531 lr=2.625361e-04
+epoch=15 step=4300/9150 loss=1.820950 slot_usage_entropy=2.0649 patch_entropy=1.1313 mean_max_mass=0.5609 robot_ratio=0.531 human_ratio=0.469 lr=2.588633e-04
+epoch=15 step=4350/9150 loss=1.950584 slot_usage_entropy=2.0606 patch_entropy=1.2529 mean_max_mass=0.5197 robot_ratio=0.312 human_ratio=0.688 lr=2.551686e-04
+epoch=15 step=4400/9150 loss=1.921218 slot_usage_entropy=2.0676 patch_entropy=1.3179 mean_max_mass=0.4854 robot_ratio=0.469 human_ratio=0.531 lr=2.514535e-04
+epoch=15 step=4450/9150 loss=1.676314 slot_usage_entropy=2.0650 patch_entropy=1.2212 mean_max_mass=0.5252 robot_ratio=0.500 human_ratio=0.500 lr=2.477192e-04
+epoch=15 step=4500/9150 loss=1.716220 slot_usage_entropy=2.0100 patch_entropy=1.1578 mean_max_mass=0.5600 robot_ratio=0.406 human_ratio=0.594 lr=2.439672e-04
+saved_viz step=4500 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=15 step=4550/9150 loss=1.656303 slot_usage_entropy=2.0252 patch_entropy=1.2329 mean_max_mass=0.5273 robot_ratio=0.500 human_ratio=0.500 lr=2.401988e-04
+epoch=16 step=4600/9150 loss=1.673374 slot_usage_entropy=2.0675 patch_entropy=1.1519 mean_max_mass=0.5695 robot_ratio=0.375 human_ratio=0.625 lr=2.364155e-04
+epoch=16 step=4650/9150 loss=1.918978 slot_usage_entropy=2.0505 patch_entropy=1.2035 mean_max_mass=0.5385 robot_ratio=0.531 human_ratio=0.469 lr=2.326187e-04
+epoch=16 step=4700/9150 loss=1.745450 slot_usage_entropy=2.0679 patch_entropy=1.2939 mean_max_mass=0.4962 robot_ratio=0.469 human_ratio=0.531 lr=2.288098e-04
+epoch=16 step=4750/9150 loss=1.690346 slot_usage_entropy=2.0580 patch_entropy=1.3599 mean_max_mass=0.4659 robot_ratio=0.406 human_ratio=0.594 lr=2.249902e-04
+epoch=16 step=4800/9150 loss=1.582477 slot_usage_entropy=2.0705 patch_entropy=1.3785 mean_max_mass=0.4598 robot_ratio=0.531 human_ratio=0.469 lr=2.211612e-04
+epoch=16 step=4850/9150 loss=1.823046 slot_usage_entropy=2.0588 patch_entropy=1.3203 mean_max_mass=0.4881 robot_ratio=0.438 human_ratio=0.562 lr=2.173245e-04
+epoch=17 step=4900/9150 loss=1.902322 slot_usage_entropy=2.0493 patch_entropy=1.3791 mean_max_mass=0.4544 robot_ratio=0.500 human_ratio=0.500 lr=2.134813e-04
+epoch=17 step=4950/9150 loss=1.655133 slot_usage_entropy=2.0449 patch_entropy=1.2168 mean_max_mass=0.5230 robot_ratio=0.500 human_ratio=0.500 lr=2.096331e-04
+epoch=17 step=5000/9150 loss=1.512343 slot_usage_entropy=2.0590 patch_entropy=1.2971 mean_max_mass=0.4925 robot_ratio=0.719 human_ratio=0.281 lr=2.057813e-04
+saved_viz step=5000 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=17 step=5050/9150 loss=1.670124 slot_usage_entropy=2.0622 patch_entropy=1.2673 mean_max_mass=0.5093 robot_ratio=0.562 human_ratio=0.438 lr=2.019273e-04
+epoch=17 step=5100/9150 loss=1.823062 slot_usage_entropy=2.0689 patch_entropy=1.3249 mean_max_mass=0.4912 robot_ratio=0.469 human_ratio=0.531 lr=1.980727e-04
+epoch=17 step=5150/9150 loss=1.566013 slot_usage_entropy=2.0683 patch_entropy=1.2977 mean_max_mass=0.5063 robot_ratio=0.500 human_ratio=0.500 lr=1.942187e-04
+epoch=18 step=5200/9150 loss=1.668706 slot_usage_entropy=2.0649 patch_entropy=1.4004 mean_max_mass=0.4483 robot_ratio=0.500 human_ratio=0.500 lr=1.903669e-04
+epoch=18 step=5250/9150 loss=1.501615 slot_usage_entropy=2.0428 patch_entropy=1.2731 mean_max_mass=0.5157 robot_ratio=0.562 human_ratio=0.438 lr=1.865187e-04
+epoch=18 step=5300/9150 loss=1.797156 slot_usage_entropy=2.0651 patch_entropy=1.2118 mean_max_mass=0.5335 robot_ratio=0.406 human_ratio=0.594 lr=1.826755e-04
+epoch=18 step=5350/9150 loss=1.739625 slot_usage_entropy=2.0637 patch_entropy=1.3262 mean_max_mass=0.4927 robot_ratio=0.531 human_ratio=0.469 lr=1.788388e-04
+epoch=18 step=5400/9150 loss=1.817653 slot_usage_entropy=2.0506 patch_entropy=1.1753 mean_max_mass=0.5527 robot_ratio=0.594 human_ratio=0.406 lr=1.750098e-04
+epoch=18 step=5450/9150 loss=1.803857 slot_usage_entropy=2.0713 patch_entropy=1.2439 mean_max_mass=0.5270 robot_ratio=0.500 human_ratio=0.500 lr=1.711902e-04
+epoch=19 step=5500/9150 loss=1.810164 slot_usage_entropy=2.0637 patch_entropy=1.2288 mean_max_mass=0.5199 robot_ratio=0.562 human_ratio=0.438 lr=1.673813e-04
+saved_viz step=5500 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=19 step=5550/9150 loss=1.471426 slot_usage_entropy=2.0452 patch_entropy=1.2750 mean_max_mass=0.5008 robot_ratio=0.562 human_ratio=0.438 lr=1.635845e-04
+epoch=19 step=5600/9150 loss=1.433363 slot_usage_entropy=2.0706 patch_entropy=1.2554 mean_max_mass=0.5261 robot_ratio=0.469 human_ratio=0.531 lr=1.598012e-04
+epoch=19 step=5650/9150 loss=1.627642 slot_usage_entropy=2.0708 patch_entropy=1.3333 mean_max_mass=0.4760 robot_ratio=0.469 human_ratio=0.531 lr=1.560328e-04
+epoch=19 step=5700/9150 loss=1.572042 slot_usage_entropy=2.0636 patch_entropy=1.2503 mean_max_mass=0.5270 robot_ratio=0.594 human_ratio=0.406 lr=1.522808e-04
+epoch=19 step=5750/9150 loss=1.842690 slot_usage_entropy=2.0705 patch_entropy=1.2432 mean_max_mass=0.5319 robot_ratio=0.469 human_ratio=0.531 lr=1.485465e-04
+epoch=20 step=5800/9150 loss=1.689623 slot_usage_entropy=2.0717 patch_entropy=1.3985 mean_max_mass=0.4521 robot_ratio=0.438 human_ratio=0.562 lr=1.448314e-04
+epoch=20 step=5850/9150 loss=1.587230 slot_usage_entropy=2.0554 patch_entropy=1.3931 mean_max_mass=0.4448 robot_ratio=0.656 human_ratio=0.344 lr=1.411367e-04
+epoch=20 step=5900/9150 loss=1.708437 slot_usage_entropy=2.0620 patch_entropy=1.4076 mean_max_mass=0.4544 robot_ratio=0.531 human_ratio=0.469 lr=1.374639e-04
+epoch=20 step=5950/9150 loss=1.537963 slot_usage_entropy=2.0412 patch_entropy=1.2632 mean_max_mass=0.5172 robot_ratio=0.438 human_ratio=0.562 lr=1.338143e-04
+epoch=20 step=6000/9150 loss=1.599955 slot_usage_entropy=2.0610 patch_entropy=1.2705 mean_max_mass=0.5063 robot_ratio=0.469 human_ratio=0.531 lr=1.301893e-04
+saved_viz step=6000 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=20 step=6050/9150 loss=1.531271 slot_usage_entropy=2.0601 patch_entropy=1.0909 mean_max_mass=0.5706 robot_ratio=0.562 human_ratio=0.438 lr=1.265902e-04
+epoch=20 step=6100/9150 loss=1.638200 slot_usage_entropy=2.0746 patch_entropy=1.3681 mean_max_mass=0.4627 robot_ratio=0.406 human_ratio=0.594 lr=1.230184e-04
+epoch=21 step=6150/9150 loss=1.644921 slot_usage_entropy=2.0557 patch_entropy=1.1362 mean_max_mass=0.5617 robot_ratio=0.625 human_ratio=0.375 lr=1.194752e-04
+epoch=21 step=6200/9150 loss=1.666867 slot_usage_entropy=2.0542 patch_entropy=1.1900 mean_max_mass=0.5362 robot_ratio=0.438 human_ratio=0.562 lr=1.159619e-04
+epoch=21 step=6250/9150 loss=1.615116 slot_usage_entropy=2.0582 patch_entropy=1.2193 mean_max_mass=0.5274 robot_ratio=0.438 human_ratio=0.562 lr=1.124798e-04
+epoch=21 step=6300/9150 loss=1.688475 slot_usage_entropy=2.0616 patch_entropy=1.1853 mean_max_mass=0.5413 robot_ratio=0.500 human_ratio=0.500 lr=1.090302e-04
+epoch=21 step=6350/9150 loss=1.682363 slot_usage_entropy=2.0615 patch_entropy=1.3293 mean_max_mass=0.4784 robot_ratio=0.469 human_ratio=0.531 lr=1.056144e-04
+epoch=21 step=6400/9150 loss=1.494767 slot_usage_entropy=2.0465 patch_entropy=1.1885 mean_max_mass=0.5442 robot_ratio=0.469 human_ratio=0.531 lr=1.022337e-04
+epoch=22 step=6450/9150 loss=1.600743 slot_usage_entropy=2.0717 patch_entropy=1.3767 mean_max_mass=0.4515 robot_ratio=0.656 human_ratio=0.344 lr=9.888931e-05
+epoch=22 step=6500/9150 loss=1.598168 slot_usage_entropy=2.0612 patch_entropy=1.3007 mean_max_mass=0.5024 robot_ratio=0.562 human_ratio=0.438 lr=9.558247e-05
+saved_viz step=6500 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=22 step=6550/9150 loss=1.645928 slot_usage_entropy=2.0706 patch_entropy=1.3236 mean_max_mass=0.4849 robot_ratio=0.562 human_ratio=0.438 lr=9.231441e-05
+epoch=22 step=6600/9150 loss=1.428719 slot_usage_entropy=2.0724 patch_entropy=1.2626 mean_max_mass=0.5171 robot_ratio=0.594 human_ratio=0.406 lr=8.908635e-05
+epoch=22 step=6650/9150 loss=1.438148 slot_usage_entropy=2.0387 patch_entropy=1.1740 mean_max_mass=0.5546 robot_ratio=0.438 human_ratio=0.562 lr=8.589949e-05
+epoch=22 step=6700/9150 loss=1.639030 slot_usage_entropy=2.0732 patch_entropy=1.2667 mean_max_mass=0.4984 robot_ratio=0.562 human_ratio=0.438 lr=8.275502e-05
+epoch=23 step=6750/9150 loss=1.445374 slot_usage_entropy=2.0653 patch_entropy=1.1335 mean_max_mass=0.5671 robot_ratio=0.500 human_ratio=0.500 lr=7.965410e-05
+epoch=23 step=6800/9150 loss=1.623479 slot_usage_entropy=2.0373 patch_entropy=1.2208 mean_max_mass=0.5325 robot_ratio=0.500 human_ratio=0.500 lr=7.659788e-05
+epoch=23 step=6850/9150 loss=1.410136 slot_usage_entropy=2.0652 patch_entropy=1.2864 mean_max_mass=0.5124 robot_ratio=0.531 human_ratio=0.469 lr=7.358750e-05
+epoch=23 step=6900/9150 loss=1.528081 slot_usage_entropy=2.0511 patch_entropy=1.1105 mean_max_mass=0.5755 robot_ratio=0.469 human_ratio=0.531 lr=7.062408e-05
+epoch=23 step=6950/9150 loss=1.698114 slot_usage_entropy=2.0656 patch_entropy=1.3081 mean_max_mass=0.4745 robot_ratio=0.594 human_ratio=0.406 lr=6.770871e-05
+epoch=23 step=7000/9150 loss=1.491390 slot_usage_entropy=2.0480 patch_entropy=1.1797 mean_max_mass=0.5462 robot_ratio=0.438 human_ratio=0.562 lr=6.484249e-05
+saved_viz step=7000 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=24 step=7050/9150 loss=1.437619 slot_usage_entropy=2.0665 patch_entropy=1.1538 mean_max_mass=0.5515 robot_ratio=0.562 human_ratio=0.438 lr=6.202647e-05
+epoch=24 step=7100/9150 loss=1.493101 slot_usage_entropy=2.0706 patch_entropy=1.1524 mean_max_mass=0.5520 robot_ratio=0.594 human_ratio=0.406 lr=5.926171e-05
+epoch=24 step=7150/9150 loss=1.662676 slot_usage_entropy=2.0697 patch_entropy=1.1546 mean_max_mass=0.5695 robot_ratio=0.500 human_ratio=0.500 lr=5.654922e-05
+epoch=24 step=7200/9150 loss=1.577675 slot_usage_entropy=2.0641 patch_entropy=1.0325 mean_max_mass=0.6333 robot_ratio=0.469 human_ratio=0.531 lr=5.389002e-05
+epoch=24 step=7250/9150 loss=1.639566 slot_usage_entropy=2.0430 patch_entropy=1.1668 mean_max_mass=0.5582 robot_ratio=0.406 human_ratio=0.594 lr=5.128509e-05
+epoch=24 step=7300/9150 loss=1.627560 slot_usage_entropy=2.0040 patch_entropy=1.0555 mean_max_mass=0.6070 robot_ratio=0.500 human_ratio=0.500 lr=4.873540e-05
+epoch=25 step=7350/9150 loss=1.475900 slot_usage_entropy=2.0572 patch_entropy=1.1296 mean_max_mass=0.5627 robot_ratio=0.500 human_ratio=0.500 lr=4.624190e-05
+epoch=25 step=7400/9150 loss=1.447360 slot_usage_entropy=2.0557 patch_entropy=1.2280 mean_max_mass=0.5390 robot_ratio=0.562 human_ratio=0.438 lr=4.380552e-05
+epoch=25 step=7450/9150 loss=1.442153 slot_usage_entropy=2.0615 patch_entropy=1.2035 mean_max_mass=0.5373 robot_ratio=0.375 human_ratio=0.625 lr=4.142716e-05
+epoch=25 step=7500/9150 loss=1.419338 slot_usage_entropy=2.0567 patch_entropy=1.2309 mean_max_mass=0.5234 robot_ratio=0.531 human_ratio=0.469 lr=3.910770e-05
+saved_viz step=7500 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=25 step=7550/9150 loss=1.501776 slot_usage_entropy=2.0603 patch_entropy=1.1459 mean_max_mass=0.5647 robot_ratio=0.594 human_ratio=0.406 lr=3.684800e-05
+epoch=25 step=7600/9150 loss=1.540776 slot_usage_entropy=2.0311 patch_entropy=1.1731 mean_max_mass=0.5614 robot_ratio=0.469 human_ratio=0.531 lr=3.464891e-05
+epoch=26 step=7650/9150 loss=1.493685 slot_usage_entropy=2.0621 patch_entropy=1.2676 mean_max_mass=0.5100 robot_ratio=0.531 human_ratio=0.469 lr=3.251124e-05
+epoch=26 step=7700/9150 loss=1.697511 slot_usage_entropy=2.0632 patch_entropy=1.2676 mean_max_mass=0.5166 robot_ratio=0.562 human_ratio=0.438 lr=3.043579e-05
+epoch=26 step=7750/9150 loss=1.439532 slot_usage_entropy=2.0660 patch_entropy=1.3349 mean_max_mass=0.4840 robot_ratio=0.312 human_ratio=0.688 lr=2.842332e-05
+epoch=26 step=7800/9150 loss=1.492755 slot_usage_entropy=2.0636 patch_entropy=1.0616 mean_max_mass=0.5797 robot_ratio=0.406 human_ratio=0.594 lr=2.647459e-05
+epoch=26 step=7850/9150 loss=1.541646 slot_usage_entropy=2.0602 patch_entropy=1.2387 mean_max_mass=0.5263 robot_ratio=0.406 human_ratio=0.594 lr=2.459031e-05
+epoch=26 step=7900/9150 loss=1.634988 slot_usage_entropy=2.0645 patch_entropy=1.1396 mean_max_mass=0.5662 robot_ratio=0.469 human_ratio=0.531 lr=2.277119e-05
+epoch=27 step=7950/9150 loss=1.429031 slot_usage_entropy=2.0514 patch_entropy=1.1665 mean_max_mass=0.5509 robot_ratio=0.406 human_ratio=0.594 lr=2.101791e-05
+epoch=27 step=8000/9150 loss=1.398653 slot_usage_entropy=2.0442 patch_entropy=1.1172 mean_max_mass=0.5733 robot_ratio=0.531 human_ratio=0.469 lr=1.933110e-05
+saved_viz step=8000 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=27 step=8050/9150 loss=1.487778 slot_usage_entropy=2.0504 patch_entropy=1.2248 mean_max_mass=0.5261 robot_ratio=0.594 human_ratio=0.406 lr=1.771141e-05
+epoch=27 step=8100/9150 loss=1.517948 slot_usage_entropy=2.0376 patch_entropy=1.0124 mean_max_mass=0.6298 robot_ratio=0.531 human_ratio=0.469 lr=1.615944e-05
+epoch=27 step=8150/9150 loss=1.570714 slot_usage_entropy=2.0477 patch_entropy=1.1923 mean_max_mass=0.5415 robot_ratio=0.531 human_ratio=0.469 lr=1.467575e-05
+epoch=27 step=8200/9150 loss=1.416227 slot_usage_entropy=2.0616 patch_entropy=1.2259 mean_max_mass=0.5312 robot_ratio=0.438 human_ratio=0.562 lr=1.326090e-05
+epoch=28 step=8250/9150 loss=1.516652 slot_usage_entropy=2.0527 patch_entropy=1.1632 mean_max_mass=0.5522 robot_ratio=0.562 human_ratio=0.438 lr=1.191542e-05
+epoch=28 step=8300/9150 loss=1.617649 slot_usage_entropy=2.0579 patch_entropy=1.1709 mean_max_mass=0.5514 robot_ratio=0.375 human_ratio=0.625 lr=1.063980e-05
+epoch=28 step=8350/9150 loss=1.470427 slot_usage_entropy=2.0676 patch_entropy=1.2541 mean_max_mass=0.5124 robot_ratio=0.406 human_ratio=0.594 lr=9.434527e-06
+epoch=28 step=8400/9150 loss=1.526039 slot_usage_entropy=2.0467 patch_entropy=1.1941 mean_max_mass=0.5460 robot_ratio=0.562 human_ratio=0.438 lr=8.300037e-06
+epoch=28 step=8450/9150 loss=1.447540 slot_usage_entropy=2.0484 patch_entropy=1.1038 mean_max_mass=0.5794 robot_ratio=0.562 human_ratio=0.438 lr=7.236757e-06
+epoch=28 step=8500/9150 loss=1.493957 slot_usage_entropy=2.0424 patch_entropy=1.2178 mean_max_mass=0.5312 robot_ratio=0.406 human_ratio=0.594 lr=6.245080e-06
+saved_viz step=8500 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=29 step=8550/9150 loss=1.604635 slot_usage_entropy=2.0227 patch_entropy=1.0259 mean_max_mass=0.6142 robot_ratio=0.625 human_ratio=0.375 lr=5.325375e-06
+epoch=29 step=8600/9150 loss=1.341529 slot_usage_entropy=2.0658 patch_entropy=1.1281 mean_max_mass=0.5601 robot_ratio=0.719 human_ratio=0.281 lr=4.477984e-06
+epoch=29 step=8650/9150 loss=1.521707 slot_usage_entropy=2.0499 patch_entropy=1.0776 mean_max_mass=0.6014 robot_ratio=0.375 human_ratio=0.625 lr=3.703222e-06
+epoch=29 step=8700/9150 loss=1.685210 slot_usage_entropy=2.0698 patch_entropy=1.1245 mean_max_mass=0.5620 robot_ratio=0.625 human_ratio=0.375 lr=3.001375e-06
+epoch=29 step=8750/9150 loss=1.477112 slot_usage_entropy=2.0515 patch_entropy=1.1355 mean_max_mass=0.5699 robot_ratio=0.594 human_ratio=0.406 lr=2.372706e-06
+epoch=29 step=8800/9150 loss=1.527026 slot_usage_entropy=2.0615 patch_entropy=1.1458 mean_max_mass=0.5527 robot_ratio=0.625 human_ratio=0.375 lr=1.817447e-06
+epoch=30 step=8850/9150 loss=1.579484 slot_usage_entropy=2.0472 patch_entropy=1.1900 mean_max_mass=0.5402 robot_ratio=0.406 human_ratio=0.594 lr=1.335805e-06
+epoch=30 step=8900/9150 loss=1.505772 slot_usage_entropy=2.0599 patch_entropy=1.1718 mean_max_mass=0.5596 robot_ratio=0.344 human_ratio=0.656 lr=9.279582e-07
+epoch=30 step=8950/9150 loss=1.441404 slot_usage_entropy=2.0511 patch_entropy=1.1352 mean_max_mass=0.5628 robot_ratio=0.531 human_ratio=0.469 lr=5.940588e-07
+epoch=30 step=9000/9150 loss=1.441976 slot_usage_entropy=2.0518 patch_entropy=1.1864 mean_max_mass=0.5416 robot_ratio=0.531 human_ratio=0.469 lr=3.342305e-07
+saved_viz step=9000 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+epoch=30 step=9050/9150 loss=1.420497 slot_usage_entropy=2.0530 patch_entropy=1.0799 mean_max_mass=0.5882 robot_ratio=0.531 human_ratio=0.469 lr=1.485699e-07
+epoch=30 step=9100/9150 loss=1.415463 slot_usage_entropy=2.0680 patch_entropy=1.1893 mean_max_mass=0.5466 robot_ratio=0.469 human_ratio=0.531 lr=3.714592e-08
+epoch=30 step=9150/9150 loss=1.473844 slot_usage_entropy=2.0367 patch_entropy=1.1839 mean_max_mass=0.5493 robot_ratio=0.562 human_ratio=0.438 lr=0.000000e+00
+saved_viz step=9150 count=4 dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+train_completed steps=9150
+loss_log=/data/kding/locomotion/htc/slot_extractor/logs/slot8_d256/train_losses.tsv
+viz_dir=/data/kding/locomotion/htc/slot_extractor/viz/slot8_d256
+ckpt=/data/kding/locomotion/htc/slot_extractor/ckpts/slot8_d256/final.pt

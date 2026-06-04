@@ -1,0 +1,13 @@
+# 忽略原始数据文件夹
+/data/egodex_raw/
+
+# 忽略模型检查点文件夹
+/ckpts/
+
+# 额外建议：忽略 Python 缓存和 IDE 配置
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

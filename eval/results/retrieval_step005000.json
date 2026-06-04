@@ -1,0 +1,86 @@
+{
+  "ckpt": "ckpts/slot8_d256/step_005000.pt",
+  "frame_csv": "data/meta/combined_frames.csv",
+  "positive_mode": "task",
+  "task_map_json": null,
+  "num_human": 1000,
+  "num_robot": 1000,
+  "label_summary_all": {
+    "domains": {
+      "human": 6784,
+      "robot": 3000
+    },
+    "tasks_by_domain": {
+      "human": {
+        "basic_pick_place": 6784
+      },
+      "robot": {
+        "gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env": 1000,
+        "gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env": 1000,
+        "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env": 1000
+      }
+    },
+    "phases": {
+      "unknown": 9784
+    }
+  },
+  "label_summary_eval": {
+    "domains": {
+      "human": 1000,
+      "robot": 1000
+    },
+    "tasks_by_domain": {
+      "human": {
+        "basic_pick_place": 1000
+      },
+      "robot": {
+        "gr1_unified/EvalPnPNovelFromTrayToPotSplitB_GR1ArmsAndWaistFourierHands_Env": 333,
+        "gr1_unified/EvalPnPNovelFromCuttingboardToPanSplitB_GR1ArmsAndWaistFourierHands_Env": 322,
+        "gr1_unified/EvalPnPNovelFromCuttingboardToCardboardboxSplitB_GR1ArmsAndWaistFourierHands_Env": 345
+      }
+    },
+    "phases": {
+      "unknown": 2000
+    }
+  },
+  "positive_query_count": 0,
+  "metrics": {
+    "slot_mean": {
+      "num_queries": 0,
+      "skipped_queries": 1000,
+      "acc": {
+        "acc@1": null,
+        "acc@5": null
+      },
+      "mean_positive_rank": null
+    },
+    "patch_mean": {
+      "num_queries": 0,
+      "skipped_queries": 1000,
+      "acc": {
+        "acc@1": null,
+        "acc@5": null
+      },
+      "mean_positive_rank": null
+    },
+    "slot_chamfer": {
+      "num_queries": 0,
+      "skipped_queries": 1000,
+      "acc": {
+        "acc@1": null,
+        "acc@5": null
+      },
+      "mean_positive_rank": null
+    },
+    "slot_hungarian": {
+      "num_queries": 0,
+      "skipped_queries": 1000,
+      "acc": {
+        "acc@1": null,
+        "acc@5": null
+      },
+      "mean_positive_rank": null
+    }
+  },
+  "caveat": "No valid human->robot positives under the chosen label rule. Current metadata has human task=basic_pick_place and robot task names are GR1 task paths; provide --task-map-json or use --positive-mode domain_any only as a diagnostic sanity check."
+}
